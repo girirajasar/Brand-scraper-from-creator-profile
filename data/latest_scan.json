@@ -1,0 +1,1736 @@
+{
+  "updated_at": "2026-12-05T18:21:25.608123+00:00",
+  "meta": {
+    "status": "paused_rate_limit",
+    "error": "Query to https://www.instagram.com/graphql/query responded with \"401 Unauthorized\": {\"message\":\"Please wait a few minutes before you try again.\",\"require_login\":true,\"igweb_rollout\":true,\"status\":\"fail\"}"
+  },
+  "posts": [
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "keego.in"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Profile Bio"
+      ],
+      "match_reason": "Profile Bio",
+      "post_date": "2026-12-05",
+      "post_url": "https://www.instagram.com/shresthvg/",
+      "shortcode": "BIO:shresthvg",
+      "caption_snippet": "Wandering soul, lens in hand 📩 Work » shresth@create.wtf ⚒️ Building @keego.in 👇🏼Travel with KEEGO on upcoming trips ✈️"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "vivo_india"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#ad",
+        "Verified Media Tag"
+      ],
+      "match_reason": "#ad, Verified Media Tag",
+      "post_date": "2026-12-05",
+      "post_url": "https://www.instagram.com/p/DgkcZJDh62S/",
+      "shortcode": "DgkcZJDh62S",
+      "caption_snippet": "Have you been to Goa? 👀 Come spend a day with us in Goa- a place I never bothered exploring before because I was too snooty about being a mountain lover, and a place where @shresthvg started his jo..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "camerawalebhaiya",
+        "joeysmovie"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-12-03",
+      "post_url": "https://www.instagram.com/p/DgfJ42UTPA3/",
+      "shortcode": "DgfJ42UTPA3",
+      "caption_snippet": "Winter Spiti Expedition but in Bollywood Style ✨🌸 . Shot and Edited by @camerawalebhaiya In frame @brindasharma @shresthvg Special Thanks to @joeysmovie for helping us with Behind the scenes 🌸"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "hrithikroshan"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-11-08",
+      "post_url": "https://www.instagram.com/p/DffJwczjUde/",
+      "shortcode": "DffJwczjUde",
+      "caption_snippet": "Happy Diwali from us to you and yours ♥️🫂 #happydiwali"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "storiesbyjosephradhik",
+        "josephradhik",
+        "mohamedjameer",
+        "nishachoudhary2994",
+        "notrishikasharma",
+        "kristaldhanaraj",
+        "whatprekdoes",
+        "rheakukreti"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-10-01",
+      "post_url": "https://www.instagram.com/p/Dd9Ehe9DxuP/",
+      "shortcode": "Dd9Ehe9DxuP",
+      "caption_snippet": "The Wedding Edit 👀 Part 2: US 🏔️💕 Us and @josephradhik wanted to pull off a kick ass shoot before the wedding around manali, and the day we started talking about it I knew we had to do it at Rohtan..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "josephradhik",
+        "storiesbyjosephradhik",
+        "mohamedjameer"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-09-25",
+      "post_url": "https://www.instagram.com/p/DdtsDmlDzGX/",
+      "shortcode": "DdtsDmlDzGX",
+      "caption_snippet": "The Wedding Edit 👀 Part 1: The Story 💕 When you shoot with @josephradhik, the least you can expect is to go ALL out with conveying your story through pictures 🥰 The first part of our shoot was our..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "yourstrulyweddingco",
+        "bhagandesign",
+        "by.krisha",
+        "makeupbymrinalini",
+        "djsavric",
+        "djsukhbir",
+        "taritpalofficial",
+        "khushaalbhatia",
+        "manukapoormehendiartist",
+        "kahn_hospitality"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-09-24",
+      "post_url": "https://www.instagram.com/p/Ddq1INTz2uF/",
+      "shortcode": "Ddq1INTz2uF",
+      "caption_snippet": "Cancelled flights. Anxious bride. Lost location. Still, we made it. Because sometimes it’s not just about a party.❤️ Kudos to the beautiful bride for planning this. The groom’s reaction was everyth..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "neosapienhq"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-09-01",
+      "post_url": "https://www.instagram.com/p/Dcv0Tp2P_xz/",
+      "shortcode": "Dcv0Tp2P_xz",
+      "caption_snippet": "Kis bhulakar ko iski zaroorat hai? 😛Share with them 🤙 I’m officially outsourcing 90% of my memory to this genie 🙌🏼✨ Neo 1 by NeoSapien: a wearable AI companion that acts like an actual second brain..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "hyundaiindia"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-08-24",
+      "post_url": "https://www.instagram.com/p/DcbXSxBD4TT/",
+      "shortcode": "DcbXSxBD4TT",
+      "caption_snippet": "Some trips you plan. Some trips plan you w/ @hyundaiindia ⚡️ When Hyundai called, I didn’t know I was signing up for two of the most different roads India has to offer, the southern tip and the Him..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "hyundaiindia"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "#collab",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, #collab, Verified Media Tag",
+      "post_date": "2026-08-08",
+      "post_url": "https://www.instagram.com/p/DbyDw17PHAN/",
+      "shortcode": "DbyDw17PHAN",
+      "caption_snippet": "Same road, brand-new feeling⛰️🚗 When trust takes the wheel, every turn becomes an adventure. Driving the Hyundai Venue with the spirit of Great India Drive 2026, where every journey is about discov..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#collab"
+      ],
+      "match_reason": "#collab",
+      "post_date": "2026-08-02",
+      "post_url": "https://www.instagram.com/p/DbiqNBdvPfi/",
+      "shortcode": "DbiqNBdvPfi",
+      "caption_snippet": "Final day was my favourite 👀🤪 Three days, one road, way too many marshmallows. Ended the trip in complete silence and somehow that said more than any conversation could’ve. What an adventure it was..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#collab"
+      ],
+      "match_reason": "#collab",
+      "post_date": "2026-08-01",
+      "post_url": "https://www.instagram.com/p/Dbf9DN4PGgu/",
+      "shortcode": "Dbf9DN4PGgu",
+      "caption_snippet": "Day two didn’t exactly go as planned 😅 Barish, fir aur barish 🌧️ But once the skies cleared, I stumbled upon a place I would’ve probably never discovered if I’d stuck to an itinerary. That’s the fu..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#collab"
+      ],
+      "match_reason": "#collab",
+      "post_date": "2026-07-31",
+      "post_url": "https://www.instagram.com/p/DbdUhy3PoUd/",
+      "shortcode": "DbdUhy3PoUd",
+      "caption_snippet": "When life starts feeling a little too predictable, maybe it’s time to stop controlling every turn 😉🤙 So that’s exactly what I did. Three days. One road. No fixed plan! I asked you to throw challeng..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "queensland",
+        "visitbrisbane",
+        "travelpocket",
+        "kakslauttanen_arctic_resort"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-07-28",
+      "post_url": "https://www.instagram.com/p/DbVx9z8D03W/",
+      "shortcode": "DbVx9z8D03W",
+      "caption_snippet": "Still living in these moments 💫 Who’s the first person you’d bring here? ✨🤩 #traveldestination #Norway #dolomites #masaimara #finland"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "indiatriumph"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-07-27",
+      "post_url": "https://www.instagram.com/p/DbTCkAuvRga/",
+      "shortcode": "DbTCkAuvRga",
+      "caption_snippet": "Delhi has a lake it forgot to mention 👀✨ Woke up before my alarm did. Left the phone charging, took the keys instead. Forty minutes later I’m knee-deep in red dust at Neeli Jheel, wondering why nob..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "thenorthface",
+        "whoop",
+        "brindasharma"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-07-13",
+      "post_url": "https://www.instagram.com/p/DavKeIQvY7M/",
+      "shortcode": "DavKeIQvY7M",
+      "caption_snippet": "How much would you rate @brindasharma skills?🔥😮‍💨 An impromptu shoot at a junkyard in Hilsa, Nepal turned out to be quite rad!!! Right? 👀✨ #photoshoot #trending #thekumarmethod #gorpcore #gorpcoref..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "djiglobal"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-07-10",
+      "post_url": "https://www.instagram.com/p/DanXwsBvfY9/",
+      "shortcode": "DanXwsBvfY9",
+      "caption_snippet": "Manali high on Cloud9, LITERALLY 🤩🔥 How much would you rate this view? 💯 There are these days where you take chances and you get rewarded for taking that leap of faith 😄♥️ #manali #monsoon #cloudpo..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#ad",
+        "#collab"
+      ],
+      "match_reason": "#ad, #collab",
+      "post_date": "2026-07-04",
+      "post_url": "https://www.instagram.com/p/DaYCgz6PPLt/",
+      "shortcode": "DaYCgz6PPLt",
+      "caption_snippet": "I wish this never happens with you 👀 2018 mein I went through a life changing experience, I was on my first solo bike trip and got stuck in the most horrific way possible, the nature had its own pl..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "oppoindia"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-06-30",
+      "post_url": "https://www.instagram.com/p/DaN2BirDSVU/",
+      "shortcode": "DaN2BirDSVU",
+      "caption_snippet": "Old Manali has a way of turning every corner into a story worth capturing. 🌿📸 With the 50MP Triple Camera System on the OPPO Find X9s, every frame is packed with stunning detail, vibrant colours. A..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "travelpocket"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-06-24",
+      "post_url": "https://www.instagram.com/p/DZ-L0ZLveM6/",
+      "shortcode": "DZ-L0ZLveM6",
+      "caption_snippet": "It’s always been him 🔱✨ Last nine days have been a roller coaster, from emotional to physical level. It’s hard to put in words. Lag raha hai brain wiring alter hogaya hai. I have been back in Delhi..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "whoop",
+        "oakley",
+        "i.am.solanki",
+        "travelpocket",
+        "arcteryx"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-06-28",
+      "post_url": "https://www.instagram.com/p/DaIjQP2j7FR/",
+      "shortcode": "DaIjQP2j7FR",
+      "caption_snippet": "Few raw moments from Kailash Yatra✨ Still can’t believe this happened!! Feels like I went to Swarg Lok ✨🔱🙌🏼 #kailash #tibet #nepal #kailashyatra #dump"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "travelpocket"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-06-21",
+      "post_url": "https://www.instagram.com/p/DZ2Yns5D5HK/",
+      "shortcode": "DZ2Yns5D5HK",
+      "caption_snippet": "Sahi aur galat ke paar 🌿 Is this a calling? 🤔 After two long years got to step foot into this beautiful neighbouring country. Can’t express how happy I feel coming back with such memories ♥️🫂 This..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "mokobara"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-06-19",
+      "post_url": "https://www.instagram.com/p/DZxfcVKPijg/",
+      "shortcode": "DZxfcVKPijg",
+      "caption_snippet": "He gave me the bug. I just got better luggage 😉🧳 Everything I chase today, I chased because he went first. This Father’s Day, I packed him something he never packed for himself. It’s been a Full ci..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "oppoindia",
+        "coloros_oppoindia"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-06-18",
+      "post_url": "https://www.instagram.com/p/DZupWdCvPdx/",
+      "shortcode": "DZupWdCvPdx",
+      "caption_snippet": "Old Manali, I’ve probably explored it a hundred times. Every lane, every turn, every momo stall feels familiar by now haha 🤪 But this time was different. OPPO Find X9s in hand, and suddenly the eve..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "hyundaiindia"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-06-13",
+      "post_url": "https://www.instagram.com/p/DZhwKc9tFGc/",
+      "shortcode": "DZhwKc9tFGc",
+      "caption_snippet": "470kms, one Creta, a damn comfortable one and a country that never looks the same twice 🌴🌤️ And honestly, the ride never stopped feeling like butter. Diesel, composed, effortless. The kind of car t..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "nexaexperience",
+        "khan.isa"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-06-05",
+      "post_url": "https://www.instagram.com/p/DZNSNU4yKCo/",
+      "shortcode": "DZNSNU4yKCo",
+      "caption_snippet": "Isa Khan and Shresth Gautam set out from Pune to Hyderabad with no fixed plans and every decision left to chance. From unexpected stops to roads they never planned to take, the journey unfolds one..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "italyexplores",
+        "oakley",
+        "salomonsportstyle",
+        "notrishikasharma",
+        "brindasharma"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-05-30",
+      "post_url": "https://www.instagram.com/p/DY95Rc5D55V/",
+      "shortcode": "DY95Rc5D55V",
+      "caption_snippet": "Dolomites is always a good idea 💯 Share with your partner💫 w/ main gang✨ #italy #mountainlife #dolomiti #dreamtrip"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "notrishikasharma",
+        "sabalgupta",
+        "deepalinankani95",
+        "navritu",
+        "rheakukreti",
+        "prekirl"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-05-23",
+      "post_url": "https://www.instagram.com/p/DYr47GdD3y3/",
+      "shortcode": "DYr47GdD3y3",
+      "caption_snippet": "She’s stuck with me forever 💍♥️🧿"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-05-22",
+      "post_url": "https://www.instagram.com/p/DYpNxvXvJLo/",
+      "shortcode": "DYpNxvXvJLo",
+      "caption_snippet": "Nepal phase 2 hits harder🔥Agree? #nepal #himalayas #trekking #trending #gorpcore"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "djiindia.official",
+        "djiglobal"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-05-19",
+      "post_url": "https://www.instagram.com/p/DYhcLXevZ1r/",
+      "shortcode": "DYhcLXevZ1r",
+      "caption_snippet": "And here’s why you need it ✨⬇️ Newest addition @djiglobal OSMO 360🔥 The hardest part of solo travel content isn’t the adventure. It’s getting the shot while living it 😏 Hanging off a speedboat nose..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "ospreypacks",
+        "brindasharma",
+        "oakley",
+        "jeepindia",
+        "patagonia",
+        "whoop",
+        "acgdaily"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-05-12",
+      "post_url": "https://www.instagram.com/p/DYPSFqxj_SI/",
+      "shortcode": "DYPSFqxj_SI",
+      "caption_snippet": "Trails, over roads 💯 April flew by in a heartbeat. Here’s an update. Life has been blooming away from the socials lately, and honestly? This year has turned out to the year of specials. Too much ha..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "prithvi_ghanta_",
+        "ultraviolette_automotive"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-05-05",
+      "post_url": "https://www.instagram.com/p/DX9RwBevS2t/",
+      "shortcode": "DX9RwBevS2t",
+      "caption_snippet": "4000+ KM on an electric motorcycle? YES!! Met @prithvi_ghanta_ who went from all the way Vijaywada to Umlingla on a motorcycle.. wait for it… an electric motorcycle 🤩 Turns out it was the @ultravio..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "#ad"
+      ],
+      "match_reason": "#ad",
+      "post_date": "2026-03-26",
+      "post_url": "https://www.instagram.com/p/DWWeILrj4fE/",
+      "shortcode": "DWWeILrj4fE",
+      "caption_snippet": "Your ideas shouldn’t pause for storage alerts. ✨🔥 Keep creating freely with SanDisk Creator Phone SSD that keeps up with you 🚀 (SanDisk Creator Phone SSD, MagSafe, iPhone, Android) Product link: ht..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "mokobara"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-03-16",
+      "post_url": "https://www.instagram.com/p/DV8xKkliJVw/",
+      "shortcode": "DV8xKkliJVw",
+      "caption_snippet": "“Last bag I’ll ever own?” 👀 Pehle mujhe bhi doubt tha. Phir use kiya and then it all made sense. Bucket storage. Hidden pockets. Love the clean silhouette ✨ Carry it once and you will get the obses..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-02-22",
+      "post_url": "https://www.instagram.com/p/DVD33LGDw1-/",
+      "shortcode": "DVD33LGDw1-",
+      "caption_snippet": "UV 10 & SPF 50 - kinda days ☀️🌊 Usually people travel to take their minds off from work and when work is travel then it really messes things up. First time in a long time Thailand felt like a true..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "match_reason": "Collab Co-Author, Verified Media Tag",
+      "post_date": "2026-02-03",
+      "post_url": "https://www.instagram.com/p/DUTJzylCBak/",
+      "shortcode": "DUTJzylCBak",
+      "caption_snippet": "Send this to your roadtrip paglus 🤩 #roadtrip #travelreels #reelsofindia #liveandlettravel"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "brindasharma",
+        "mishka_of_mountains"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-02-02",
+      "post_url": "https://www.instagram.com/p/DUQizPcgYr-/",
+      "shortcode": "DUQizPcgYr-",
+      "caption_snippet": "January in a minute 🥡🥢 Back to back two trips to Manali, one impromptu trip to Ladakh and so much snow that that it got hard to swipe or type, just how I like 😉✨ #januarydump #dump #manali #ladakh"
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "djiglobal",
+        "djiindia.official"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-01-28",
+      "post_url": "https://www.instagram.com/p/DUDfZLAD_Lb/",
+      "shortcode": "DUDfZLAD_Lb",
+      "caption_snippet": "Kis ke bare me soch rahe ho? Tag that person 😉 Woke up today again to a complete whiteout! It started late but kehete hai na der aayi but durust aati 😅🤩 #manali #wintermanali #djiglobal #snowfall #..."
+    },
+    {
+      "creator_handle": "shresthvg",
+      "brand_handles": [
+        "djiglobal",
+        "djiindia.official"
+      ],
+      "brand_names": [],
+      "promo_codes": [],
+      "match_reasons": [
+        "Verified Media Tag"
+      ],
+      "match_reason": "Verified Media Tag",
+      "post_date": "2026-01-27",
+      "post_url": "https://www.instagram.com/p/DUA_aiDDzHx/",
+      "shortcode": "DUA_aiDDzHx",
+      "caption_snippet": "Sunder hai na?✨ It’s been cloudy since morning and finally it has started to snow again. Just sitting in the room looking outside feels like ek sapna hai isi chul me thro drone uda ke dekh bhi liye..."
+    }
+  ],
+  "master_brands": [
+    {
+      "brand_handle": "brindasharma",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 14,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-12-03"
+    },
+    {
+      "brand_handle": "djiglobal",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 4,
+      "match_signals": [
+        "Verified Media Tag",
+        "Collab Co-Author"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-10"
+    },
+    {
+      "brand_handle": "travelpocket",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 4,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-28"
+    },
+    {
+      "brand_handle": "djiindia.official",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 3,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-19"
+    },
+    {
+      "brand_handle": "hyundaiindia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 3,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag",
+        "#collab"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-08-24"
+    },
+    {
+      "brand_handle": "notrishikasharma",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 3,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "oakley",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 3,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-28"
+    },
+    {
+      "brand_handle": "whoop",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 3,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-13"
+    },
+    {
+      "brand_handle": "josephradhik",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "mohamedjameer",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "mokobara",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-19"
+    },
+    {
+      "brand_handle": "oppoindia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Verified Media Tag",
+        "Collab Co-Author"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-30"
+    },
+    {
+      "brand_handle": "rheakukreti",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "storiesbyjosephradhik",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 2,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "acgdaily",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-12"
+    },
+    {
+      "brand_handle": "arcteryx",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-28"
+    },
+    {
+      "brand_handle": "bhagandesign",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "by.krisha",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "camerawalebhaiya",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-12-03"
+    },
+    {
+      "brand_handle": "coloros_oppoindia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-18"
+    },
+    {
+      "brand_handle": "deepalinankani95",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-23"
+    },
+    {
+      "brand_handle": "djsavric",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "djsukhbir",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "hrithikroshan",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-11-08"
+    },
+    {
+      "brand_handle": "i.am.solanki",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-28"
+    },
+    {
+      "brand_handle": "indiatriumph",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-27"
+    },
+    {
+      "brand_handle": "italyexplores",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-30"
+    },
+    {
+      "brand_handle": "jeepindia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-12"
+    },
+    {
+      "brand_handle": "joeysmovie",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-12-03"
+    },
+    {
+      "brand_handle": "kahn_hospitality",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "kakslauttanen_arctic_resort",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-28"
+    },
+    {
+      "brand_handle": "keego.in",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Profile Bio"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-12-05"
+    },
+    {
+      "brand_handle": "khan.isa",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-05"
+    },
+    {
+      "brand_handle": "khushaalbhatia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "kristaldhanaraj",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "makeupbymrinalini",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "manukapoormehendiartist",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "mishka_of_mountains",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-02-02"
+    },
+    {
+      "brand_handle": "navritu",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-23"
+    },
+    {
+      "brand_handle": "neosapienhq",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-01"
+    },
+    {
+      "brand_handle": "nexaexperience",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-06-05"
+    },
+    {
+      "brand_handle": "nishachoudhary2994",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "ospreypacks",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-12"
+    },
+    {
+      "brand_handle": "patagonia",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-12"
+    },
+    {
+      "brand_handle": "prekirl",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-23"
+    },
+    {
+      "brand_handle": "prithvi_ghanta_",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-05"
+    },
+    {
+      "brand_handle": "queensland",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-28"
+    },
+    {
+      "brand_handle": "sabalgupta",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-23"
+    },
+    {
+      "brand_handle": "salomonsportstyle",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-30"
+    },
+    {
+      "brand_handle": "taritpalofficial",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    },
+    {
+      "brand_handle": "thenorthface",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-13"
+    },
+    {
+      "brand_handle": "ultraviolette_automotive",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-05-05"
+    },
+    {
+      "brand_handle": "visitbrisbane",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-07-28"
+    },
+    {
+      "brand_handle": "vivo_india",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "#ad",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-12-05"
+    },
+    {
+      "brand_handle": "whatprekdoes",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-10-01"
+    },
+    {
+      "brand_handle": "yourstrulyweddingco",
+      "is_handle": true,
+      "creators": [
+        "shresthvg"
+      ],
+      "creator_count": 1,
+      "collab_count": 1,
+      "match_signals": [
+        "Collab Co-Author",
+        "Verified Media Tag"
+      ],
+      "promo_codes": [],
+      "latest_post_date": "2026-09-24"
+    }
+  ],
+  "logs": [
+    {
+      "time": "23:46:50",
+      "level": "info",
+      "message": "Scanner initialized (Anonymous mode (no login), speed: safe). Queued 1 profile(s)."
+    },
+    {
+      "time": "23:46:50",
+      "level": "info",
+      "message": "Loading profile @shresthvg (1/1)..."
+    },
+    {
+      "time": "23:46:51",
+      "level": "match",
+      "message": "@shresthvg Profile Bio: found -> @keego.in"
+    },
+    {
+      "time": "23:46:58",
+      "level": "match",
+      "message": "@shresthvg Posts 2: [#ad, Verified Media Tag] -> @vivo_india"
+    },
+    {
+      "time": "23:47:03",
+      "level": "match",
+      "message": "@shresthvg Posts 3: [Collab Co-Author, Verified Media Tag] -> @brindasharma, @camerawalebhaiya, @joeysmovie"
+    },
+    {
+      "time": "23:47:07",
+      "level": "match",
+      "message": "@shresthvg Posts 4: [Verified Media Tag] -> @brindasharma, @hrithikroshan"
+    },
+    {
+      "time": "23:47:22",
+      "level": "match",
+      "message": "@shresthvg Posts 7: [Collab Co-Author, Verified Media Tag] -> @storiesbyjosephradhik, @josephradhik, @mohamedjameer, @nishachoudhary2994, @notrishikasharma, @kristaldhanaraj, @whatprekdoes, @rheakukreti"
+    },
+    {
+      "time": "23:47:27",
+      "level": "match",
+      "message": "@shresthvg Posts 8: [Collab Co-Author, Verified Media Tag] -> @josephradhik, @storiesbyjosephradhik, @mohamedjameer"
+    },
+    {
+      "time": "23:47:33",
+      "level": "match",
+      "message": "@shresthvg Posts 9: [Collab Co-Author, Verified Media Tag] -> @brindasharma, @yourstrulyweddingco, @bhagandesign, @by.krisha, @makeupbymrinalini, @djsavric, @djsukhbir, @taritpalofficial, @khushaalbhatia, @manukapoormehendiartist, @kahn_hospitality"
+    },
+    {
+      "time": "23:47:39",
+      "level": "match",
+      "message": "@shresthvg Posts 10: [Collab Co-Author, Verified Media Tag] -> @neosapienhq"
+    },
+    {
+      "time": "23:47:43",
+      "level": "match",
+      "message": "@shresthvg Posts 11: [Collab Co-Author, Verified Media Tag] -> @hyundaiindia"
+    },
+    {
+      "time": "23:47:50",
+      "level": "match",
+      "message": "@shresthvg Posts 12: [Collab Co-Author, #collab, Verified Media Tag] -> @hyundaiindia"
+    },
+    {
+      "time": "23:48:03",
+      "level": "match",
+      "message": "@shresthvg Posts 14: [#collab] -> (no handle tagged)"
+    },
+    {
+      "time": "23:48:06",
+      "level": "match",
+      "message": "@shresthvg Posts 15: [#collab] -> (no handle tagged)"
+    },
+    {
+      "time": "23:48:10",
+      "level": "match",
+      "message": "@shresthvg Posts 16: [#collab] -> (no handle tagged)"
+    },
+    {
+      "time": "23:48:16",
+      "level": "match",
+      "message": "@shresthvg Posts 17: [Verified Media Tag] -> @queensland, @visitbrisbane, @travelpocket, @kakslauttanen_arctic_resort"
+    },
+    {
+      "time": "23:48:22",
+      "level": "match",
+      "message": "@shresthvg Posts 18: [Collab Co-Author, Verified Media Tag] -> @indiatriumph"
+    },
+    {
+      "time": "23:48:28",
+      "level": "match",
+      "message": "@shresthvg Posts 19: [Verified Media Tag] -> @thenorthface, @whoop, @brindasharma"
+    },
+    {
+      "time": "23:48:35",
+      "level": "match",
+      "message": "@shresthvg Posts 20: [Verified Media Tag] -> @djiglobal"
+    },
+    {
+      "time": "23:48:39",
+      "level": "match",
+      "message": "@shresthvg Posts 21: [#ad, #collab] -> (no handle tagged)"
+    },
+    {
+      "time": "23:48:45",
+      "level": "match",
+      "message": "@shresthvg Posts 22: [Verified Media Tag] -> @oppoindia"
+    },
+    {
+      "time": "23:48:52",
+      "level": "match",
+      "message": "@shresthvg Posts 23: [Verified Media Tag] -> @brindasharma, @travelpocket"
+    },
+    {
+      "time": "23:48:58",
+      "level": "match",
+      "message": "@shresthvg Posts 24: [Verified Media Tag] -> @brindasharma, @whoop, @oakley, @i.am.solanki, @travelpocket, @arcteryx"
+    },
+    {
+      "time": "23:49:04",
+      "level": "match",
+      "message": "@shresthvg Posts 25: [Verified Media Tag] -> @brindasharma, @travelpocket"
+    },
+    {
+      "time": "23:49:08",
+      "level": "match",
+      "message": "@shresthvg Posts 26: [Verified Media Tag] -> @mokobara"
+    },
+    {
+      "time": "23:49:14",
+      "level": "match",
+      "message": "@shresthvg Posts 27: [Collab Co-Author, Verified Media Tag] -> @oppoindia, @coloros_oppoindia"
+    },
+    {
+      "time": "23:49:20",
+      "level": "match",
+      "message": "@shresthvg Posts 28: [Collab Co-Author, Verified Media Tag] -> @hyundaiindia"
+    },
+    {
+      "time": "23:49:30",
+      "level": "match",
+      "message": "@shresthvg Posts 30: [Collab Co-Author, Verified Media Tag] -> @nexaexperience, @khan.isa"
+    },
+    {
+      "time": "23:49:36",
+      "level": "match",
+      "message": "@shresthvg Posts 31: [Verified Media Tag] -> @italyexplores, @oakley, @salomonsportstyle, @notrishikasharma, @brindasharma"
+    },
+    {
+      "time": "23:49:42",
+      "level": "match",
+      "message": "@shresthvg Posts 32: [Collab Co-Author, Verified Media Tag] -> @brindasharma, @notrishikasharma, @sabalgupta, @deepalinankani95, @navritu, @rheakukreti, @prekirl"
+    },
+    {
+      "time": "23:49:47",
+      "level": "match",
+      "message": "@shresthvg Posts 33: [Verified Media Tag] -> @brindasharma"
+    },
+    {
+      "time": "23:49:53",
+      "level": "match",
+      "message": "@shresthvg Posts 34: [Collab Co-Author, Verified Media Tag] -> @djiindia.official, @djiglobal"
+    },
+    {
+      "time": "23:50:13",
+      "level": "match",
+      "message": "@shresthvg Posts 37: [Verified Media Tag] -> @ospreypacks, @brindasharma, @oakley, @jeepindia, @patagonia, @whoop, @acgdaily"
+    },
+    {
+      "time": "23:50:18",
+      "level": "match",
+      "message": "@shresthvg Posts 38: [Verified Media Tag] -> @prithvi_ghanta_, @ultraviolette_automotive"
+    },
+    {
+      "time": "23:50:25",
+      "level": "match",
+      "message": "@shresthvg Posts 39: [#ad] -> (no handle tagged)"
+    },
+    {
+      "time": "23:50:32",
+      "level": "match",
+      "message": "@shresthvg Posts 40: [Verified Media Tag] -> @mokobara"
+    },
+    {
+      "time": "23:50:38",
+      "level": "match",
+      "message": "@shresthvg Posts 41: [Verified Media Tag] -> @brindasharma"
+    },
+    {
+      "time": "23:50:50",
+      "level": "match",
+      "message": "@shresthvg Posts 43: [Collab Co-Author, Verified Media Tag] -> @brindasharma"
+    },
+    {
+      "time": "23:50:56",
+      "level": "match",
+      "message": "@shresthvg Posts 44: [Verified Media Tag] -> @brindasharma, @mishka_of_mountains"
+    },
+    {
+      "time": "23:51:06",
+      "level": "match",
+      "message": "@shresthvg Posts 46: [Verified Media Tag] -> @djiglobal, @djiindia.official"
+    },
+    {
+      "time": "23:51:10",
+      "level": "match",
+      "message": "@shresthvg Posts 47: [Verified Media Tag] -> @djiglobal, @djiindia.official"
+    },
+    {
+      "time": "23:51:25",
+      "level": "info",
+      "message": "Scanning Reels for @shresthvg (up to 50)..."
+    },
+    {
+      "time": "23:51:25",
+      "level": "error",
+      "message": "429 Too Many Requests: Query to https://www.instagram.com/graphql/query responded with \"401 Unauthorized\": {\"message\":\"Please wait a few minutes before you try again.\",\"require_login\":true,\"igweb_rollout\":true,\"status\":\"fail\"}. Paused gracefully — all collected data is saved and exportable."
+    }
+  ]
+}
